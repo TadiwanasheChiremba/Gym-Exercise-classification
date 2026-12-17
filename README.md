@@ -92,4 +92,4 @@ Evaluate on independently collected, video-disjoint datasets; conduct controlled
 
 ## AI assistance and authorship
 
-Generative AI assisted with code development, debugging, documentation and report preparation. The project authors are responsible for the experimental design, execution, data curation, interpretation and verification of the submitted work. Notebook documentation was edited with AI assistance without rerunning the experiments. Individual contributions and AI prompt records should be documented in accordance with the course submission requirements.
+Generative AI assisted with code development, debugging, documentation and report preparation. The project authors are responsible for the experimental design, execution, data curation, interpretation and verification of the submitted work.
